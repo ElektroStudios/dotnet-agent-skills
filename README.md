@@ -8,7 +8,6 @@ Reusable agent skills for .NET development, including Visual Basic .NET, C# and 
 | [vbnet-async](skills/vbnet-async/SKILL.md) | Asynchronous programming, cancellation and threading. |
 | [vbnet-docs](skills/vbnet-docs/SKILL.md) | XML documentation and maintainable API comments. |
 | [vbnet-xunit](skills/vbnet-xunit/SKILL.md) | Regression tests and xUnit practices for VB.NET. |
-
 | [dotnet-winforms](skills/dotnet-winforms/SKILL.md) | Windows Forms lifecycle, layout, painting, UI threading and testing in C# or VB.NET. |
 | [dotnet-wpf](skills/dotnet-wpf/SKILL.md) | WPF XAML, binding, dependency properties, resources and Dispatcher threading in C# or VB.NET. |
 
